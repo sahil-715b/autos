@@ -1,0 +1,1055 @@
+[
+  {
+    "id": 1,
+    "title": "Introduction to Machine Learning",
+    "icon": "Book",
+    "gradient": "from-teal-400 to-green-500",
+    "content": "",
+    "tags": [
+      "Introduction",
+      "Machine",
+      "Learning"
+    ],
+    "readTime": "5 min read",
+    "difficulty": "Beginner"
+  },
+  {
+    "id": 2,
+    "title": "Types of Machine Learning (Supervised, Unsupervised, Reinforcement)",
+    "icon": "Book",
+    "gradient": "from-green-500 to-emerald-500",
+    "content": "",
+    "tags": [
+      "Types",
+      "Machine",
+      "Learning",
+      "Supervised",
+      "Unsupervised",
+      "Reinforcement"
+    ],
+    "readTime": "6 min read",
+    "difficulty": "Beginner"
+  },
+  {
+    "id": 3,
+    "title": "Applications of ML in real-world",
+    "icon": "Book",
+    "gradient": "from-blue-400 to-cyan-500",
+    "content": "",
+    "tags": [
+      "Applications"
+    ],
+    "readTime": "6 min read",
+    "difficulty": "Beginner"
+  },
+  {
+    "id": 4,
+    "title": "Differences: ML vs. AI vs. DL vs. Data Science",
+    "icon": "Book",
+    "gradient": "from-green-500 to-emerald-500",
+    "content": "",
+    "tags": [
+      "Differences:",
+      "Data",
+      "Science"
+    ],
+    "readTime": "6 min read",
+    "difficulty": "Beginner"
+  },
+  {
+    "id": 5,
+    "title": "Data Collection",
+    "icon": "Book",
+    "gradient": "from-pink-500 to-orange-500",
+    "content": "",
+    "tags": [
+      "Data",
+      "Collection"
+    ],
+    "readTime": "5 min read",
+    "difficulty": "Advanced"
+  },
+  {
+    "id": 6,
+    "title": "Data Cleaning",
+    "icon": "Book",
+    "gradient": "from-blue-400 to-cyan-500",
+    "content": "",
+    "tags": [
+      "Data",
+      "Cleaning"
+    ],
+    "readTime": "5 min read",
+    "difficulty": "Advanced"
+  },
+  {
+    "id": 7,
+    "title": "Feature Selection",
+    "icon": "Book",
+    "gradient": "from-blue-500 to-indigo-500",
+    "content": "",
+    "tags": [
+      "Feature",
+      "Selection"
+    ],
+    "readTime": "5 min read",
+    "difficulty": "Advanced"
+  },
+  {
+    "id": 8,
+    "title": "Feature Engineering",
+    "icon": "Book",
+    "gradient": "from-green-500 to-emerald-500",
+    "content": "",
+    "tags": [
+      "Feature",
+      "Engineering"
+    ],
+    "readTime": "5 min read",
+    "difficulty": "Advanced"
+  },
+  {
+    "id": 9,
+    "title": "Feature Scaling (Normalization & Standardization)",
+    "icon": "Book",
+    "gradient": "from-blue-500 to-indigo-500",
+    "content": "",
+    "tags": [
+      "Feature",
+      "Scaling",
+      "Normalization",
+      "Standardization"
+    ],
+    "readTime": "6 min read",
+    "difficulty": "Intermediate"
+  },
+  {
+    "id": 10,
+    "title": "Handling Missing Data & Outliers",
+    "icon": "Book",
+    "gradient": "from-blue-400 to-cyan-500",
+    "content": "",
+    "tags": [
+      "Handling",
+      "Missing",
+      "Data",
+      "Outliers"
+    ],
+    "readTime": "6 min read",
+    "difficulty": "Advanced"
+  },
+  {
+    "id": 11,
+    "title": "Dimensionality Reduction (PCA, LDA, t-SNE)",
+    "icon": "Book",
+    "gradient": "from-purple-600 to-indigo-600",
+    "content": "",
+    "tags": [
+      "Dimensionality",
+      "Reduction"
+    ],
+    "readTime": "6 min read",
+    "difficulty": "Advanced"
+  },
+  {
+    "id": 12,
+    "title": "Linear Regression",
+    "icon": "Book",
+    "gradient": "from-pink-500 to-orange-500",
+    "content": "",
+    "tags": [
+      "Linear",
+      "Regression"
+    ],
+    "readTime": "5 min read",
+    "difficulty": "Intermediate"
+  },
+  {
+    "id": 13,
+    "title": "Polynomial Regression",
+    "icon": "Book",
+    "gradient": "from-blue-500 to-indigo-500",
+    "content": "",
+    "tags": [
+      "Polynomial",
+      "Regression"
+    ],
+    "readTime": "5 min read",
+    "difficulty": "Intermediate"
+  },
+  {
+    "id": 14,
+    "title": "Ridge, Lasso, ElasticNet Regression",
+    "icon": "Book",
+    "gradient": "from-blue-400 to-cyan-500",
+    "content": "",
+    "tags": [
+      "Ridge",
+      "Lasso",
+      "Regression"
+    ],
+    "readTime": "5 min read",
+    "difficulty": "Intermediate"
+  },
+  {
+    "id": 15,
+    "title": "Logistic Regression",
+    "icon": "Book",
+    "gradient": "from-pink-500 to-orange-500",
+    "content": "",
+    "tags": [
+      "Logistic",
+      "Regression"
+    ],
+    "readTime": "5 min read",
+    "difficulty": "Intermediate"
+  },
+  {
+    "id": 16,
+    "title": "K-Nearest Neighbors (KNN)",
+    "icon": "Book",
+    "gradient": "from-green-500 to-emerald-500",
+    "content": "",
+    "tags": [
+      "K",
+      "Nearest",
+      "Neighbors"
+    ],
+    "readTime": "5 min read",
+    "difficulty": "Advanced"
+  },
+  {
+    "id": 17,
+    "title": "Support Vector Machines (SVM)",
+    "icon": "Book",
+    "gradient": "from-purple-600 to-indigo-600",
+    "content": "",
+    "tags": [
+      "Support",
+      "Vector",
+      "Machines"
+    ],
+    "readTime": "5 min read",
+    "difficulty": "Advanced"
+  },
+  {
+    "id": 18,
+    "title": "Decision Trees",
+    "icon": "Book",
+    "gradient": "from-pink-500 to-orange-500",
+    "content": "",
+    "tags": [
+      "Decision",
+      "Trees"
+    ],
+    "readTime": "5 min read",
+    "difficulty": "Advanced"
+  },
+  {
+    "id": 19,
+    "title": "Random Forest",
+    "icon": "Book",
+    "gradient": "from-green-500 to-emerald-500",
+    "content": "",
+    "tags": [
+      "Random",
+      "Forest"
+    ],
+    "readTime": "5 min read",
+    "difficulty": "Advanced"
+  },
+  {
+    "id": 20,
+    "title": "Naive Bayes Classifier",
+    "icon": "Book",
+    "gradient": "from-blue-500 to-indigo-500",
+    "content": "",
+    "tags": [
+      "Naive",
+      "Bayes",
+      "Classifier"
+    ],
+    "readTime": "5 min read",
+    "difficulty": "Advanced"
+  },
+  {
+    "id": 21,
+    "title": "Gradient Boosting (XGBoost, LightGBM, CatBoost)",
+    "icon": "Book",
+    "gradient": "from-purple-500 to-pink-500",
+    "content": "",
+    "tags": [
+      "Gradient",
+      "Boosting"
+    ],
+    "readTime": "6 min read",
+    "difficulty": "Advanced"
+  },
+  {
+    "id": 22,
+    "title": "K-Means Clustering",
+    "icon": "Book",
+    "gradient": "from-purple-600 to-indigo-600",
+    "content": "",
+    "tags": [
+      "K",
+      "Means",
+      "Clustering"
+    ],
+    "readTime": "5 min read",
+    "difficulty": "Intermediate"
+  },
+  {
+    "id": 23,
+    "title": "Hierarchical Clustering",
+    "icon": "Book",
+    "gradient": "from-blue-400 to-cyan-500",
+    "content": "",
+    "tags": [
+      "Hierarchical",
+      "Clustering"
+    ],
+    "readTime": "5 min read",
+    "difficulty": "Intermediate"
+  },
+  {
+    "id": 24,
+    "title": "DBSCAN",
+    "icon": "Book",
+    "gradient": "from-purple-600 to-indigo-600",
+    "content": "",
+    "tags": [],
+    "readTime": "5 min read",
+    "difficulty": "Advanced"
+  },
+  {
+    "id": 25,
+    "title": "Association Rule Learning (Apriori, ECLAT)",
+    "icon": "Book",
+    "gradient": "from-blue-400 to-cyan-500",
+    "content": "",
+    "tags": [
+      "Association",
+      "Rule",
+      "Learning",
+      "Apriori"
+    ],
+    "readTime": "6 min read",
+    "difficulty": "Advanced"
+  },
+  {
+    "id": 26,
+    "title": "Anomaly Detection",
+    "icon": "Book",
+    "gradient": "from-teal-400 to-green-500",
+    "content": "",
+    "tags": [
+      "Anomaly",
+      "Detection"
+    ],
+    "readTime": "5 min read",
+    "difficulty": "Advanced"
+  },
+  {
+    "id": 27,
+    "title": "Markov Decision Processes (MDP)",
+    "icon": "Book",
+    "gradient": "from-red-400 to-yellow-400",
+    "content": "",
+    "tags": [
+      "Markov",
+      "Decision",
+      "Processes"
+    ],
+    "readTime": "5 min read",
+    "difficulty": "Advanced"
+  },
+  {
+    "id": 28,
+    "title": "Q-Learning",
+    "icon": "Book",
+    "gradient": "from-purple-600 to-indigo-600",
+    "content": "",
+    "tags": [
+      "Q",
+      "Learning"
+    ],
+    "readTime": "5 min read",
+    "difficulty": "Advanced"
+  },
+  {
+    "id": 29,
+    "title": "Deep Q-Networks (DQN)",
+    "icon": "Book",
+    "gradient": "from-yellow-400 to-red-500",
+    "content": "",
+    "tags": [
+      "Deep",
+      "Q",
+      "Networks"
+    ],
+    "readTime": "5 min read",
+    "difficulty": "Advanced"
+  },
+  {
+    "id": 30,
+    "title": "Policy Gradient Methods",
+    "icon": "Book",
+    "gradient": "from-pink-500 to-orange-500",
+    "content": "",
+    "tags": [
+      "Policy",
+      "Gradient",
+      "Methods"
+    ],
+    "readTime": "5 min read",
+    "difficulty": "Advanced"
+  },
+  {
+    "id": 31,
+    "title": "Multi-Armed Bandits",
+    "icon": "Book",
+    "gradient": "from-pink-500 to-orange-500",
+    "content": "",
+    "tags": [
+      "Multi",
+      "Armed",
+      "Bandits"
+    ],
+    "readTime": "5 min read",
+    "difficulty": "Advanced"
+  },
+  {
+    "id": 32,
+    "title": "Perceptron and Multilayer Perceptrons (MLP)",
+    "icon": "Book",
+    "gradient": "from-purple-600 to-indigo-600",
+    "content": "",
+    "tags": [
+      "Perceptron",
+      "Multilayer",
+      "Perceptrons"
+    ],
+    "readTime": "6 min read",
+    "difficulty": "Advanced"
+  },
+  {
+    "id": 33,
+    "title": "Backpropagation",
+    "icon": "Book",
+    "gradient": "from-blue-400 to-cyan-500",
+    "content": "",
+    "tags": [
+      "Backpropagation"
+    ],
+    "readTime": "5 min read",
+    "difficulty": "Advanced"
+  },
+  {
+    "id": 34,
+    "title": "Activation Functions",
+    "icon": "Book",
+    "gradient": "from-purple-600 to-indigo-600",
+    "content": "",
+    "tags": [
+      "Activation",
+      "Functions"
+    ],
+    "readTime": "5 min read",
+    "difficulty": "Advanced"
+  },
+  {
+    "id": 35,
+    "title": "Loss Functions",
+    "icon": "Book",
+    "gradient": "from-blue-500 to-indigo-500",
+    "content": "",
+    "tags": [
+      "Loss",
+      "Functions"
+    ],
+    "readTime": "5 min read",
+    "difficulty": "Advanced"
+  },
+  {
+    "id": 36,
+    "title": "Optimizers (SGD, Adam, RMSprop)",
+    "icon": "Book",
+    "gradient": "from-yellow-400 to-red-500",
+    "content": "",
+    "tags": [
+      "Optimizers",
+      "Adam"
+    ],
+    "readTime": "5 min read",
+    "difficulty": "Advanced"
+  },
+  {
+    "id": 37,
+    "title": "Convolutional Neural Networks (CNN)",
+    "icon": "Book",
+    "gradient": "from-purple-500 to-pink-500",
+    "content": "",
+    "tags": [
+      "Convolutional",
+      "Neural",
+      "Networks"
+    ],
+    "readTime": "5 min read",
+    "difficulty": "Advanced"
+  },
+  {
+    "id": 38,
+    "title": "Recurrent Neural Networks (RNN)",
+    "icon": "Book",
+    "gradient": "from-yellow-400 to-red-500",
+    "content": "",
+    "tags": [
+      "Recurrent",
+      "Neural",
+      "Networks"
+    ],
+    "readTime": "5 min read",
+    "difficulty": "Advanced"
+  },
+  {
+    "id": 39,
+    "title": "Long Short-Term Memory (LSTM)",
+    "icon": "Book",
+    "gradient": "from-green-500 to-emerald-500",
+    "content": "",
+    "tags": [
+      "Long",
+      "Short",
+      "Term",
+      "Memory"
+    ],
+    "readTime": "5 min read",
+    "difficulty": "Advanced"
+  },
+  {
+    "id": 40,
+    "title": "Gated Recurrent Units (GRU)",
+    "icon": "Book",
+    "gradient": "from-purple-600 to-indigo-600",
+    "content": "",
+    "tags": [
+      "Gated",
+      "Recurrent",
+      "Units"
+    ],
+    "readTime": "5 min read",
+    "difficulty": "Advanced"
+  },
+  {
+    "id": 41,
+    "title": "Transformers (BERT, GPT)",
+    "icon": "Book",
+    "gradient": "from-green-500 to-emerald-500",
+    "content": "",
+    "tags": [
+      "Transformers"
+    ],
+    "readTime": "5 min read",
+    "difficulty": "Advanced"
+  },
+  {
+    "id": 42,
+    "title": "Bias-Variance Tradeoff",
+    "icon": "Book",
+    "gradient": "from-blue-400 to-cyan-500",
+    "content": "",
+    "tags": [
+      "Bias",
+      "Variance",
+      "Tradeoff"
+    ],
+    "readTime": "5 min read",
+    "difficulty": "Advanced"
+  },
+  {
+    "id": 43,
+    "title": "Underfitting vs. Overfitting",
+    "icon": "Book",
+    "gradient": "from-green-500 to-emerald-500",
+    "content": "",
+    "tags": [
+      "Underfitting",
+      "Overfitting"
+    ],
+    "readTime": "5 min read",
+    "difficulty": "Advanced"
+  },
+  {
+    "id": 44,
+    "title": "Cross-Validation (K-Fold, Stratified)",
+    "icon": "Book",
+    "gradient": "from-green-500 to-emerald-500",
+    "content": "",
+    "tags": [
+      "Cross",
+      "Validation",
+      "K",
+      "Fold",
+      "Stratified"
+    ],
+    "readTime": "5 min read",
+    "difficulty": "Advanced"
+  },
+  {
+    "id": 45,
+    "title": "Confusion Matrix",
+    "icon": "Book",
+    "gradient": "from-green-500 to-emerald-500",
+    "content": "",
+    "tags": [
+      "Confusion",
+      "Matrix"
+    ],
+    "readTime": "5 min read",
+    "difficulty": "Advanced"
+  },
+  {
+    "id": 46,
+    "title": "Precision, Recall, F1 Score",
+    "icon": "Book",
+    "gradient": "from-blue-400 to-cyan-500",
+    "content": "",
+    "tags": [
+      "Precision",
+      "Recall",
+      "F1",
+      "Score"
+    ],
+    "readTime": "5 min read",
+    "difficulty": "Advanced"
+  },
+  {
+    "id": 47,
+    "title": "ROC Curve, AUC",
+    "icon": "Book",
+    "gradient": "from-purple-500 to-pink-500",
+    "content": "",
+    "tags": [
+      "Curve"
+    ],
+    "readTime": "5 min read",
+    "difficulty": "Advanced"
+  },
+  {
+    "id": 48,
+    "title": "Hyperparameter Tuning (Grid Search, Random Search, Bayesian Optimization)",
+    "icon": "Book",
+    "gradient": "from-yellow-400 to-red-500",
+    "content": "",
+    "tags": [
+      "Hyperparameter",
+      "Tuning",
+      "Grid",
+      "Search",
+      "Random",
+      "Search",
+      "Bayesian",
+      "Optimization"
+    ],
+    "readTime": "6 min read",
+    "difficulty": "Intermediate"
+  },
+  {
+    "id": 49,
+    "title": "Text Preprocessing (Tokenization, Lemmatization)",
+    "icon": "Book",
+    "gradient": "from-green-500 to-emerald-500",
+    "content": "",
+    "tags": [
+      "Text",
+      "Preprocessing",
+      "Tokenization",
+      "Lemmatization"
+    ],
+    "readTime": "5 min read",
+    "difficulty": "Advanced"
+  },
+  {
+    "id": 50,
+    "title": "Bag of Words, TF-IDF",
+    "icon": "Book",
+    "gradient": "from-green-500 to-emerald-500",
+    "content": "",
+    "tags": [
+      "Bag",
+      "Words"
+    ],
+    "readTime": "5 min read",
+    "difficulty": "Advanced"
+  },
+  {
+    "id": 51,
+    "title": "Word Embeddings (Word2Vec, GloVe, FastText)",
+    "icon": "Book",
+    "gradient": "from-blue-500 to-indigo-500",
+    "content": "",
+    "tags": [
+      "Word",
+      "Embeddings",
+      "Word2Vec"
+    ],
+    "readTime": "6 min read",
+    "difficulty": "Advanced"
+  },
+  {
+    "id": 52,
+    "title": "Named Entity Recognition (NER)",
+    "icon": "Book",
+    "gradient": "from-teal-400 to-green-500",
+    "content": "",
+    "tags": [
+      "Named",
+      "Entity",
+      "Recognition"
+    ],
+    "readTime": "5 min read",
+    "difficulty": "Advanced"
+  },
+  {
+    "id": 53,
+    "title": "Sentiment Analysis",
+    "icon": "Book",
+    "gradient": "from-yellow-400 to-red-500",
+    "content": "",
+    "tags": [
+      "Sentiment",
+      "Analysis"
+    ],
+    "readTime": "5 min read",
+    "difficulty": "Advanced"
+  },
+  {
+    "id": 54,
+    "title": "Language Models (RNNs, LSTMs, Transformers)",
+    "icon": "Book",
+    "gradient": "from-blue-400 to-cyan-500",
+    "content": "",
+    "tags": [
+      "Language",
+      "Models",
+      "Transformers"
+    ],
+    "readTime": "6 min read",
+    "difficulty": "Advanced"
+  },
+  {
+    "id": 55,
+    "title": "Image Classification",
+    "icon": "Book",
+    "gradient": "from-purple-600 to-indigo-600",
+    "content": "",
+    "tags": [
+      "Image",
+      "Classification"
+    ],
+    "readTime": "5 min read",
+    "difficulty": "Advanced"
+  },
+  {
+    "id": 56,
+    "title": "Object Detection (YOLO, SSD, Faster R-CNN)",
+    "icon": "Book",
+    "gradient": "from-green-500 to-emerald-500",
+    "content": "",
+    "tags": [
+      "Object",
+      "Detection",
+      "Faster",
+      "R"
+    ],
+    "readTime": "6 min read",
+    "difficulty": "Advanced"
+  },
+  {
+    "id": 57,
+    "title": "Image Segmentation (U-Net, Mask R-CNN)",
+    "icon": "Book",
+    "gradient": "from-green-500 to-emerald-500",
+    "content": "",
+    "tags": [
+      "Image",
+      "Segmentation",
+      "U",
+      "Net",
+      "Mask",
+      "R"
+    ],
+    "readTime": "6 min read",
+    "difficulty": "Advanced"
+  },
+  {
+    "id": 58,
+    "title": "Image Augmentation",
+    "icon": "Book",
+    "gradient": "from-purple-600 to-indigo-600",
+    "content": "",
+    "tags": [
+      "Image",
+      "Augmentation"
+    ],
+    "readTime": "5 min read",
+    "difficulty": "Advanced"
+  },
+  {
+    "id": 59,
+    "title": "Transfer Learning",
+    "icon": "Book",
+    "gradient": "from-green-500 to-emerald-500",
+    "content": "",
+    "tags": [
+      "Transfer",
+      "Learning"
+    ],
+    "readTime": "5 min read",
+    "difficulty": "Advanced"
+  },
+  {
+    "id": 60,
+    "title": "Generative Adversarial Networks (GANs)",
+    "icon": "Book",
+    "gradient": "from-purple-500 to-pink-500",
+    "content": "",
+    "tags": [
+      "Generative",
+      "Adversarial",
+      "Networks"
+    ],
+    "readTime": "5 min read",
+    "difficulty": "Advanced"
+  },
+  {
+    "id": 61,
+    "title": "Self-Supervised Learning",
+    "icon": "Book",
+    "gradient": "from-purple-500 to-pink-500",
+    "content": "",
+    "tags": [
+      "Self",
+      "Supervised",
+      "Learning"
+    ],
+    "readTime": "5 min read",
+    "difficulty": "Advanced"
+  },
+  {
+    "id": 62,
+    "title": "Semi-Supervised Learning",
+    "icon": "Book",
+    "gradient": "from-pink-500 to-orange-500",
+    "content": "",
+    "tags": [
+      "Semi",
+      "Supervised",
+      "Learning"
+    ],
+    "readTime": "5 min read",
+    "difficulty": "Advanced"
+  },
+  {
+    "id": 63,
+    "title": "Multi-Task Learning",
+    "icon": "Book",
+    "gradient": "from-green-500 to-emerald-500",
+    "content": "",
+    "tags": [
+      "Multi",
+      "Task",
+      "Learning"
+    ],
+    "readTime": "5 min read",
+    "difficulty": "Advanced"
+  },
+  {
+    "id": 64,
+    "title": "Meta-Learning",
+    "icon": "Book",
+    "gradient": "from-blue-400 to-cyan-500",
+    "content": "",
+    "tags": [
+      "Meta",
+      "Learning"
+    ],
+    "readTime": "5 min read",
+    "difficulty": "Advanced"
+  },
+  {
+    "id": 65,
+    "title": "Federated Learning",
+    "icon": "Book",
+    "gradient": "from-blue-500 to-indigo-500",
+    "content": "",
+    "tags": [
+      "Federated",
+      "Learning"
+    ],
+    "readTime": "5 min read",
+    "difficulty": "Advanced"
+  },
+  {
+    "id": 66,
+    "title": "Explainable AI (XAI)",
+    "icon": "Book",
+    "gradient": "from-blue-500 to-indigo-500",
+    "content": "",
+    "tags": [
+      "Explainable"
+    ],
+    "readTime": "5 min read",
+    "difficulty": "Advanced"
+  },
+  {
+    "id": 67,
+    "title": "AutoML",
+    "icon": "Book",
+    "gradient": "from-yellow-400 to-red-500",
+    "content": "",
+    "tags": [],
+    "readTime": "5 min read",
+    "difficulty": "Advanced"
+  },
+  {
+    "id": 68,
+    "title": "Python (Numpy, Pandas, Scikit-learn)",
+    "icon": "Book",
+    "gradient": "from-yellow-400 to-red-500",
+    "content": "",
+    "tags": [
+      "Python",
+      "Numpy",
+      "Pandas",
+      "Scikit"
+    ],
+    "readTime": "5 min read",
+    "difficulty": "Advanced"
+  },
+  {
+    "id": 69,
+    "title": "TensorFlow & Keras",
+    "icon": "Book",
+    "gradient": "from-purple-500 to-pink-500",
+    "content": "",
+    "tags": [
+      "Keras"
+    ],
+    "readTime": "5 min read",
+    "difficulty": "Advanced"
+  },
+  {
+    "id": 70,
+    "title": "PyTorch",
+    "icon": "Book",
+    "gradient": "from-purple-500 to-pink-500",
+    "content": "",
+    "tags": [],
+    "readTime": "5 min read",
+    "difficulty": "Advanced"
+  },
+  {
+    "id": 71,
+    "title": "OpenCV",
+    "icon": "Book",
+    "gradient": "from-red-400 to-yellow-400",
+    "content": "",
+    "tags": [],
+    "readTime": "5 min read",
+    "difficulty": "Advanced"
+  },
+  {
+    "id": 72,
+    "title": "Hugging Face Transformers",
+    "icon": "Book",
+    "gradient": "from-green-500 to-emerald-500",
+    "content": "",
+    "tags": [
+      "Hugging",
+      "Face",
+      "Transformers"
+    ],
+    "readTime": "5 min read",
+    "difficulty": "Advanced"
+  },
+  {
+    "id": 73,
+    "title": "MLflow, DVC (for ML Ops)",
+    "icon": "Book",
+    "gradient": "from-red-400 to-yellow-400",
+    "content": "",
+    "tags": [
+      "Ops"
+    ],
+    "readTime": "6 min read",
+    "difficulty": "Advanced"
+  },
+  {
+    "id": 74,
+    "title": "Model Serialization (Pickle, Joblib, ONNX)",
+    "icon": "Book",
+    "gradient": "from-purple-500 to-pink-500",
+    "content": "",
+    "tags": [
+      "Model",
+      "Serialization",
+      "Pickle",
+      "Joblib"
+    ],
+    "readTime": "6 min read",
+    "difficulty": "Advanced"
+  },
+  {
+    "id": 75,
+    "title": "REST APIs using Flask/FastAPI",
+    "icon": "Book",
+    "gradient": "from-red-400 to-yellow-400",
+    "content": "",
+    "tags": [
+      "Flask"
+    ],
+    "readTime": "5 min read",
+    "difficulty": "Advanced"
+  },
+  {
+    "id": 76,
+    "title": "Docker for ML Models",
+    "icon": "Book",
+    "gradient": "from-red-400 to-yellow-400",
+    "content": "",
+    "tags": [
+      "Docker",
+      "Models"
+    ],
+    "readTime": "5 min read",
+    "difficulty": "Advanced"
+  },
+  {
+    "id": 77,
+    "title": "Model Monitoring & Retraining",
+    "icon": "Book",
+    "gradient": "from-purple-600 to-indigo-600",
+    "content": "",
+    "tags": [
+      "Model",
+      "Monitoring",
+      "Retraining"
+    ],
+    "readTime": "5 min read",
+    "difficulty": "Advanced"
+  },
+  {
+    "id": 78,
+    "title": "CI/CD Pipelines in ML",
+    "icon": "Book",
+    "gradient": "from-green-500 to-emerald-500",
+    "content": "",
+    "tags": [
+      "Pipelines"
+    ],
+    "readTime": "5 min read",
+    "difficulty": "Advanced"
+  }
+]
